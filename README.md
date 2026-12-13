@@ -19,6 +19,10 @@
 | :---: | :---: |
 | ![Mirrovia in dark mode with a connected demo phone](docs/assets/dark.png) | ![Mirrovia in light mode with a connected demo phone](docs/assets/light.png) |
 
+| Screen mirroring | Webcam controls |
+| :---: | :---: |
+| [![Mirrored phone screen with performance stats and audio settings](docs/assets/screen-mirror.png)](docs/assets/screen-mirror.png) | [![Paused webcam with image adjustments and recording controls](docs/assets/webcam.png)](docs/assets/webcam.png) |
+
 ## Quick start
 
 1. Download the **Windows x64 ZIP** from [Releases](https://github.com/vjxkulhari/Mirrovia/releases/latest). The automatic source archives contain documentation only.
