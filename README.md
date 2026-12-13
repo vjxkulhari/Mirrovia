@@ -56,7 +56,7 @@ Preview and recording work without installing the optional camera component. To 
 > [!IMPORTANT]
 > The Windows build and optional installer are unsigned. The installer requires administrator approval to register a machine-wide Media Foundation component under Program Files. Install it only if you trust the release.
 
-Reopen Mirrovia, start webcam mode and choose **Aaina Camera (Windows Virtual Camera)** in your calling app. The original device name is retained for compatibility. Choose a microphone separately. A Windows microphone driver is not included.
+Reopen Mirrovia, start webcam mode and choose **Mirrovia Camera (Windows Virtual Camera)** in your calling app. Choose a microphone separately. A Windows microphone driver is not included.
 
 The virtual camera outputs 720p at 30 or 60 FPS. Android determines which capture modes are available to Mirrovia. A 30 FPS feed repeats frames when the receiving app requests 60 FPS.
 
@@ -65,7 +65,7 @@ The virtual camera outputs 720p at 30 or 60 FPS. Android determines which captur
 **Check for updates** displays the result in Settings. When a newer version is available, select **Update** to open that release in your browser. Close Mirrovia before extracting the new build into a fresh folder.
 
 > [!NOTE]
-> The v1.0.0 ZIP was refreshed to add inline update checks. If your copy opens a dialog, [download the refreshed ZIP](https://github.com/vjxkulhari/Mirrovia/releases/download/v1.0.0/Mirrovia-v1.0.0-Windows-x64.zip) manually. Both builds have the same version number.
+> Upgrading from v1.0.0? Select **Mirrovia Camera (Windows Virtual Camera)** again in your calling app if it remembers the previous Aaina Camera name.
 
 <details>
 <summary>Verify the download in PowerShell</summary>
@@ -73,7 +73,7 @@ The virtual camera outputs 720p at 30 or 60 FPS. Android determines which captur
 Run this in the download folder and compare the hash with the SHA-256 file attached to the release.
 
 ~~~powershell
-Get-FileHash .\Mirrovia-v1.0.0-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\Mirrovia-v1.0.1-Windows-x64.zip -Algorithm SHA256
 ~~~
 </details>
 
